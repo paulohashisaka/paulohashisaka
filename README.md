@@ -50,4 +50,4 @@ I value discipline, growth, and consistency more than motivation.
 ## 📫 Contact
 
 - GitHub: [@paulohashisaka](https://github.com/paulohashisaka)
-- LinkedIn: [Paulo Henrique Hashisaka](https://www.linkedin.com/in/paulohashisaka/)
+- LinkedIn: [Paulo Hashisaka](https://www.linkedin.com/in/paulohashisaka/)
