@@ -1,4 +1,3 @@
-<!--
 # PH 👋
 
 **Multilingual Instructor | Translator | Creative Professional | Future Developer**
@@ -51,5 +50,4 @@ I value discipline, growth, and consistency more than motivation.
 ## 📫 Contact
 
 - GitHub: [@paulohashisaka](https://github.com/paulohashisaka)
--->
 
