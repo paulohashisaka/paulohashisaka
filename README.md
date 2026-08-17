@@ -1,53 +1,55 @@
-# PH 👋
+# Hi, I'm Paulo Hashisaka 👋
 
-**Multilingual Instructor | Translator | Creative Professional | Future Developer**
+I'm a Japan-based web development learner and career changer, currently building practical projects with **HTML, CSS, JavaScript, Git, GitHub, and Node.js**.
 
-Welcome to my GitHub profile.
+After many years working in Japan with recruitment, technical training, translation, and support for foreign workers, I decided to move closer to software development and start building products myself.
 
-I'm based in Japan and currently transitioning deeper into the world of technology, programming, and AI. My background combines education, languages, design, communication, and practical problem-solving.
+My background gives me a strong understanding of real workplace problems, cross-cultural communication, and user needs in Japanese business environments. I speak **Portuguese, Japanese, English, and Spanish**, and Japanese communication is one of my key strengths for working in Japan-based teams.
 
-## 🚀 About Me
+## What I'm focusing on
 
-- Based in Japan
-- Instructor and translator
-- Fluent in Portuguese, Japanese, English, Spanish, and Italian
-- Experienced in design, communication, and content creation
-- Currently studying programming and AI development
+- Building responsive web pages and small web applications
+- Improving my JavaScript and Node.js skills
+- Writing cleaner, more organized code
+- Creating projects that solve practical problems
+- Preparing for web developer and software engineer opportunities in Japan
 
-## 🌱 Currently Learning
+## Current technical skills
 
 - HTML
 - CSS
 - JavaScript
-- TypeScript
-- Python
+- Git & GitHub
+- Node.js
+- Responsive Design
+- CSS Grid
+- Async/Await
+
+## Recent learning
+
+- JavaScript Advanced: Async/Await
+- Node.js
+- CSS Grid and Intermediate CSS
+- HTML
 - Git & GitHub
 
-## 🎯 My Mission
+## Professional background
 
-To build useful digital solutions that can truly help people, especially in real-life challenges involving communication, business, and daily life in Japan.
+Before focusing on web development, I worked in Japan in areas such as:
 
-## 💡 Interests
+- Technical and safety training for foreign workers
+- Recruitment and candidate support
+- Translation and interpretation
+- Cross-cultural communication
+- Manufacturing and workforce support environments
 
-- Artificial Intelligence
-- Web Development
-- Automation
-- Education
-- Multilingual solutions
-- Practical technology for everyday use
+I'm now using this experience to build software with a practical, user-focused mindset.
 
-## 🤝 Open To
+## Goal
 
-- Learning
-- Collaboration
-- New opportunities
-- Meaningful projects
+My goal is to grow into a web developer who can contribute to meaningful products, especially in teams where technical skills, Japanese communication, and an international perspective are valuable.
 
-## ⚡ Fun Fact
-
-I value discipline, growth, and consistency more than motivation.
-
-## 📫 Contact
+## Connect with me
 
 - GitHub: [@paulohashisaka](https://github.com/paulohashisaka)
 - LinkedIn: [Paulo Hashisaka](https://www.linkedin.com/in/paulohashisaka/)
