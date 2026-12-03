@@ -1,55 +1,104 @@
 # Hi, I'm Paulo Hashisaka 👋
 
-I'm a Japan-based web development learner and career changer, currently building practical projects with **HTML, CSS, JavaScript, Git, GitHub, and Node.js**.
+### Full-Stack Developer | React, JavaScript, SaaS & WordPress
 
-After many years working in Japan with recruitment, technical training, translation, and support for foreign workers, I decided to move closer to software development and start building products myself.
+I'm a Japan-based web developer focused on building modern,
+practical, and user-friendly digital solutions for businesses
+and entrepreneurs.
 
-My background gives me a strong understanding of real workplace problems, cross-cultural communication, and user needs in Japanese business environments. I speak **Portuguese, Japanese, English, and Spanish**, and Japanese communication is one of my key strengths for working in Japan-based teams.
+I combine software development with a professional background
+in business management, graphic design, technical education,
+and multicultural communication.
 
-## What I'm focusing on
+My goal is to transform real-world business needs into
+functional and maintainable digital products.
 
-- Building responsive web pages and small web applications
-- Improving my JavaScript and Node.js skills
-- Writing cleaner, more organized code
-- Creating projects that solve practical problems
-- Preparing for web developer and software engineer opportunities in Japan
+## 🚀 What I Build
 
-## Current technical skills
+- Business websites and landing pages
+- Custom web applications
+- SaaS platforms and MVPs
+- Progressive Web Apps (PWA)
+- Administrative dashboards
+- Online booking and scheduling systems
+- WordPress websites
+- Database-driven applications
 
-- HTML
-- CSS
+## 🛠️ Technology Stack
+
+### Frontend
+- HTML5
+- CSS3
 - JavaScript
-- Git & GitHub
-- Node.js
+- React
+- Vite
 - Responsive Design
-- CSS Grid
-- Async/Await
 
-## Recent learning
-
-- JavaScript Advanced: Async/Await
+### Backend & Database
 - Node.js
-- CSS Grid and Intermediate CSS
-- HTML
+- Supabase
+- PostgreSQL
+- REST APIs
+
+### CMS & Design
+- WordPress
+- Adobe Photoshop
+- Adobe Illustrator
+- Adobe InDesign
+
+### Development Tools
 - Git & GitHub
+- Visual Studio Code
 
-## Professional background
+## 💻 Selected Projects
 
-Before focusing on web development, I worked in Japan in areas such as:
+### Yoyaku
+An online appointment scheduling application.
 
-- Technical and safety training for foreign workers
-- Recruitment and candidate support
+### iMarriage
+A web application for wedding planning and management.
+
+### AZ Corporation
+A commercial WordPress website featuring a vehicle catalog
+and content management functionality.
+
+## 🌏 Professional Background
+
+Living and working in Japan since 2000, I bring a
+multicultural perspective and practical business experience
+to software development.
+
+My professional background includes:
+
+- Business management
+- Graphic and editorial design
+- Technical education
 - Translation and interpretation
-- Cross-cultural communication
-- Manufacturing and workforce support environments
+- Industrial operations
 
-I'm now using this experience to build software with a practical, user-focused mindset.
+## 🗣️ Languages
 
-## Goal
+- Portuguese — Native
+- Japanese — Fluent
+- English — Fluent
+- Spanish — Conversational
 
-My goal is to grow into a web developer who can contribute to meaningful products, especially in teams where technical skills, Japanese communication, and an international perspective are valuable.
+## 📈 Currently Focused On
 
-## Connect with me
+- Full-stack web development
+- SaaS product development
+- Business process automation
+- Database-driven applications
+- Improving software quality and architecture
 
-- GitHub: [@paulohashisaka](https://github.com/paulohashisaka)
-- LinkedIn: [Paulo Hashisaka](https://www.linkedin.com/in/paulohashisaka/)
+## 🤝 Let's Connect
+
+I'm interested in freelance opportunities, professional
+collaborations, and building meaningful digital products.
+
+[GitHub](https://github.com/paulohashisaka) |
+[Upwork](https://www.upwork.com/freelancers/paulohashisaka)
+
+---
+
+*Building technology that solves real-world problems.*
